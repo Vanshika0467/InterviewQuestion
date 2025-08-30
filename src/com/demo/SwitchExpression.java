@@ -18,6 +18,7 @@ public class SwitchExpression {
 		default -> "Unknown Day";
 		};
 		System.out.println(dayName);
+		System.out.println("All days");
 	}
 
 }
